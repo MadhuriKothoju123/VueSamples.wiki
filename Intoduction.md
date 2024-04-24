@@ -1,4 +1,4 @@
-# Intoduction
+# vue JS Advantages:
 *  Easy to understand.
 * Flexibility (As application complexity increases we can more vue components).
 * Versatility(vue can work with other libraries and frameworks(UI Component Libraries(BootstrapVue,Vuetify)) state management libraries(vuex, view-redux), Axios.
