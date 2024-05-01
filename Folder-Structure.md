@@ -19,3 +19,5 @@ SCSS or SASS files are compiled into standard CSS.
 ## Public 
 * When we build the vue application the content in the public folder will be copied into the build output file which is not proccessed by webpack are vue cli.
 * This folder is typically used for assets that need to be publicly accessible, such as images, fonts, or static HTML files.
+##node_modules
+*  Managing dependencies and all dependencies are installed 
