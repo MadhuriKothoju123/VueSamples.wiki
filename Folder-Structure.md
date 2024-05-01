@@ -2,7 +2,12 @@
 
 *  'src' directory is the backbone of a Vue.js application. It's where the main application files reside.
 *  it houses the components, views, assets, and the pivotal main.js file
-### component:
+### component
 Contains reusable components. we can use these components.
-### views:
+### views
 * the 'views' folder is about page-level components. These components often integrate multiple smaller components from the 'components' folder to construct a full page. 
+### assets
+* we can store the all the static resources(images, style sheets and fonts) which will processed by webpack
+(Images might be compressed to reduce their file size.
+Stylesheets can be minified, removing unnecessary spaces and comments.
+SCSS or SASS files are compiled into standard CSS. 
