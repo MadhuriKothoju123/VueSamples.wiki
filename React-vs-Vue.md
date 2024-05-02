@@ -4,6 +4,7 @@
 2. Existing Projects: Well-suited for integrating into existing projects due to its flexibility.
 3. Smaller Projects: Ideal for building smaller, less complex SPAs where simplicity is a priority.
 4. Two-Way Data Binding: If two-way data binding aligns better with your development style, Vue.js might be a good fit.
+5.When we made any changes in code, the changes will reflect in browser without refresh.
 * Choosing React.js:
 
 1. Large-Scale Applications: Well-suited for building complex and scalable single-page applications.
