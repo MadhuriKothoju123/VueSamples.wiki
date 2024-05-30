@@ -7,3 +7,4 @@
 * We get name clashes we multiple mixins uses property with same name and it is hard to understand where certain properties or methods come from.
 * Type Safety: Better support for TypeScript and enhanced type inference.
 * Explicitness: Dependencies are explicit, making it easier to understand and track where state and methods come from.
+* Better logic for reusable
