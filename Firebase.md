@@ -21,7 +21,7 @@ JavaScript module bundlers can do many things, but one of their most useful feat
 * deep query data return.
 * Security rules are written in a JSON-like language.
 * Rules are applied at the database level.
-2.Cloud Firestore:
+ 2.Cloud Firestore:
 * flexible, scalable NoSQL cloud database.
 * The data stored in documents, and they are organized into collections.
 * Document can contain various types of datatypes of data(premitive, complex nested objects, even reafference to subcollection)
