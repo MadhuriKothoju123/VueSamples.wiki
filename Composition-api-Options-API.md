@@ -1,0 +1,2 @@
+* Options api uses options like data, methods and mounted(lifecycle hooks) and  the data(state) and methods are tightly coupled within the component, making it harder to reuse.
+* We have Mixins in options api but issue is like if we have mixins  with data properties as same name then Namespace Collisions 
