@@ -28,6 +28,21 @@ Cloud Firestore:
 * The data stored in documents, and they are organized into collections.
 * Document can contain various types of datatypes of data(premitive, complex nested objects, even reafference to subcollection)
 
+### Firebase functions
+*** Http function:**
+
+
+
+
+*** Callable Functions:**
+
+
+
+**trigger Functions**
+
+
+
+
 
 
 
