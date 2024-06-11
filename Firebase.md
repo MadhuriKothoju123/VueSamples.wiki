@@ -29,12 +29,19 @@ Cloud Firestore:
 * Document can contain various types of datatypes of data(premitive, complex nested objects, even reafference to subcollection)
 
 ### Firebase functions
-*** Http function:**
+* are serverless mean cloud will manage and allocate dynamic servers based on usage. just developers need to focus on code and just run the application.
+* Ex: we have Events, schedular tasks, sending out daily reports, cleaning up old data, or performing scheduled backups, order confirmations, password resets, or promotional offers(notifications).
+* Autoscaling.
+* Cost efficiency.
+
+** Http function:**
+
+* 
 
 
 
 
-*** Callable Functions:**
+** Callable Functions:**
 
 
 
